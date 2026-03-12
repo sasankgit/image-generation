@@ -1,0 +1,15 @@
+# Training data - use Google Drive instead
+photos/
+
+# Model outputs
+gan_output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Model weights (large files)
+*.pt
+*.pth
